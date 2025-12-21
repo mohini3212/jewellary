@@ -548,25 +548,32 @@ ul {
 /**** REVIEWS SECTION ENDS ****/
 
 /**** FOOTER SECTION START ****/
-.logo {
+
+
+.logo-footer {
     display: flex;
     align-items: center;
 
-    & .icon {
-        margin-right: 2rem;
+
+    & .bi {
+        margin-right: 1.5rem;
         font-size: 3rem;
+    }
+
+
+    & h3 {
+        font-family: "Playfair Display", serif;
+        font-size: 3.2rem;
+        letter-spacing: 0.2rem;
     }
 }
 
-.logo h2 {
-    font-family: "Playfair Display", serif;
-    font-size: 3.2rem;
-    letter-spacing: 0.2rem;
-
-
+.icon .bi {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 2rem;
+    margin-right: 0.5rem;
 }
-
-
 
 
 footer {
